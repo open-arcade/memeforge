@@ -1,0 +1,4 @@
+MEMEFORGE PARTY V2 — MULTIPLAYER BUILD
+Version marker: memeforge-party-v2.0.0
+Required server marker: MEMEFORGE_PARTY_V2_SERVER
+Required homepage: public/index.html
